@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <title>Con Crédito | Simulação Segura</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root { --primary: #00bcd4; --dark: #010816; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: var(--dark); color: white; scroll-behavior: smooth; }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .text-gradient { background: linear-gradient(to right, #fff, #00bcd4); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .btn-glow:hover { box-shadow: 0 0 25px rgba(0, 188, 212, 0.4); transform: translateY(-2px); }
+        .mascot-shadow { filter: drop-shadow(0 15px 30px rgba(0, 188, 212, 0.25)); }
+        
+        /* Ajustes para Celular */
+        @media (max-width: 768px) {
+            .hero-title { font-size: 2.5rem !important; line-height: 1.2 !important; }
+            .bg-blob { display: none; }
+        }
+        
+        .bg-blob {
+            position: absolute; width: 400px; height: 400px; background: rgba(0, 188, 212, 0.1);
+            filter: blur(100px); border-radius: 50%; z-index: -1;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Navbar Responsiva -->
+    <nav class="fixed w-full z-50 glass py-3">
+        <div class="container mx-auto px-4 md:px-6 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-cyan-500 rounded-lg flex items-center justify-center font-bold text-xl shadow-lg shadow-cyan-500/30">CC</div>
+                <div class="leading-none">
+                    <p class="font-bold text-sm md:text-base uppercase tracking-tighter">Con Crédito</p>
+                    <p class="text-[8px] text-cyan-400 tracking-[0.2em] font-bold uppercase">Soluções Financeiras</p>
+                </div>
+            </div>
+            <a href="https://wa.me/5531988787866" target="_blank" class="btn-glow bg-cyan-500 text-white px-5 py-2 rounded-full font-bold text-xs flex items-center gap-2 transition-all">
+                <i class="fab fa-whatsapp text-sm"></i> <span class="hidden sm:inline">Fale Conosco</span><span class="sm:hidden">WhatsApp</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 md:pt-48 pb-20 relative">
+        <div class="bg-blob top-10 right-0"></div>
+        <div class="container mx-auto px-4 md:px-6 flex flex-col lg:flex-row items-center gap-12">
+            
+            <div class="w-full lg:w-1/2 space-y-8 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 bg-cyan-500/10 border border-cyan-500/20 px-4 py-2 rounded-full">
+                    <span class="w-2 h-2 bg-cyan-500 rounded-full animate-pulse"></span>
+                    <span class="text-cyan-400 text-[10px] font-bold uppercase tracking-widest">Tecnologia e Segurança Bancária</span>
+                </div>
+                <h1 class="hero-title text-5xl md:text-7xl font-extrabold leading-tight">
+                    O Crédito que <br> <span class="text-gradient">Você Precisa,</span> <br>
+                    <span class="text-cyan-500">com quem confia!</span>
+                </h1>
+                <p class="text-gray-400 text-sm md:text-lg max-w-lg mx-auto lg:mx-0">
+                    Processo 100% digital, seguro e transparente. Receba sua análise em minutos sem sair de casa.
+                </p>
+                <div class="flex justify-center lg:justify-start">
+                    <a href="#simular" class="btn-glow bg-white text-black px-12 py-5 rounded-2xl font-black uppercase text-sm transition-all shadow-xl">Simular Agora</a>
+                </div>
+            </div>
+            
+            <div class="w-full lg:w-1/2 flex justify-center lg:justify-end">
+                <img src="mascote.png" alt="Mascote Con Crédito" class="w-full max-w-[500px] mascot-shadow transform hover:scale-105 transition-duration-500">
+            </div>
+        </div>
+    </section>
+
+    <!-- Soluções em Grid (5 Opções) -->
+    <section class="py-24 bg-white/5">
+        <div class="container mx-auto px-4">
+            <h2 class="text-center text-[10px] font-black text-cyan-500 uppercase tracking-[0.4em] mb-12">Nossas Modalidades</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 md:gap-6">
+                <div class="glass p-6 rounded-[32px] text-center hover:border-cyan-500 transition-all">
+                    <i class="fas fa-piggy-bank text-cyan-500 text-2xl mb-3"></i>
+                    <p class="text-[10px] font-bold uppercase">FGTS</p>
+                </div>
+                <div class="glass p-6 rounded-[32px] text-center hover:border-cyan-500 transition-all">
+                    <i class="fas fa-wallet text-cyan-500 text-2xl mb-3"></i>
+                    <p class="text-[10px] font-bold uppercase">Consignado</p>
+                </div>
+                <div class="glass p-6 rounded-[32px] text-center hover:border-cyan-500 transition-all">
+                    <i class="fas fa-users text-cyan-500 text-2xl mb-3"></i>
+                    <p class="text-[10px] font-bold uppercase">Bolsa Família</p>
+                </div>
+                <div class="glass p-6 rounded-[32px] text-center hover:border-cyan-500 transition-all">
+                    <i class="fas fa-car text-cyan-500 text-2xl mb-3"></i>
+                    <p class="text-[10px] font-bold uppercase">Veicular</p>
+                </div>
+                <div class="glass p-6 rounded-[32px] text-center hover:border-cyan-500 transition-all">
+                    <i class="fas fa-plus text-cyan-500 text-2xl mb-3"></i>
+                    <p class="text-[10px] font-bold uppercase">Outros</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulário Blindado -->
+    <section id="simular" class="py-24">
+        <div class="container mx-auto px-4">
+            <div class="glass rounded-[48px] p-6 md:p-16 max-w-6xl mx-auto shadow-2xl border-white/5 relative overflow-hidden">
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <div class="text-center lg:text-left">
+                        <h2 class="text-4xl md:text-5xl font-black uppercase mb-6 leading-tight">Simulação <span class="text-cyan-500">Protegida.</span></h2>
+                        <p class="text-gray-400 text-lg mb-8">Seus dados são criptografados e enviados diretamente para nossa central de operações.</p>
+                        <div class="inline-flex items-center gap-3 bg-cyan-500/10 px-4 py-2 rounded-xl border border-cyan-500/20">
+                            <i class="fas fa-user-shield text-cyan-500"></i>
+                            <span class="text-[10px] font-bold uppercase">Lei Geral de Proteção de Dados (LGPD)</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-black/40 p-6 md:p-10 rounded-[40px] border border-white/5">
+                        <form id="formFinal" action="https://api.web3forms.com/submit" method="POST" class="space-y-5">
+                            
+                            <!-- NOVA CHAVE ATUALIZADA -->
+                            <input type="hidden" name="access_key" value="9eea65c2-826c-4c92-9abe-0214bd8c9575">
+                            <input type="hidden" name="redirect" value="https://wa.me/5531988787866">
+                            
+                            <!-- Anti-Bot -->
+                            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                            <div>
+                                <label class="text-[10px] font-bold text-gray-500 uppercase ml-2 tracking-widest">Nome Completo</label>
+                                <input type="text" name="nome" id="nome" required placeholder="Nome e Sobrenome" class="w-full bg-white/5 border border-white/10 rounded-2xl p-4 text-white focus:border-cyan-500 outline-none transition-all">
+                            </div>
+                            
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="text-[10px] font-bold text-gray-500 uppercase ml-2 tracking-widest">CPF (11 números)</label>
+                                    <input type="text" name="cpf" id="cpf" required maxlength="11" placeholder="Apenas números" oninput="this.value = this.value.replace(/[^0-9]/g, '')" class="w-full bg-white/5 border border-white/10 rounded-2xl p-4 text-white focus:border-cyan-500 outline-none transition-all">
+                                </div>
+                                <div>
+                                    <label class="text-[10px] font-bold text-gray-500 uppercase ml-2 tracking-widest">WhatsApp (11 números)</label>
+                                    <input type="text" name="whatsapp" id="whatsapp" required maxlength="11" placeholder="31988887777" oninput="this.value = this.value.replace(/[^0-9]/g, '')" class="w-full bg-white/5 border border-white/10 rounded-2xl p-4 text-white focus:border-cyan-500 outline-none transition-all">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="text-[10px] font-bold text-gray-500 uppercase ml-2 tracking-widest">O que você busca?</label>
+                                <select name="servico" required class="w-full bg-white border border-white/10 rounded-2xl p-4 text-gray-900 font-bold outline-none cursor-pointer">
+                                    <option value="" disabled selected>Selecione uma opção</option>
+                                    <option value="FGTS">Antecipação FGTS</option>
+                                    <option value="Consignado">Empréstimo Consignado</option>
+                                    <option value="Veiculo">Garantia Veicular</option>
+                                    <option value="Bolsa">Crédito Bolsa Família</option>
+                                    <option value="Outros">Outras Soluções</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" id="btnSubmit" class="w-full bg-cyan-500 hover:bg-cyan-400 text-white font-black py-5 rounded-2xl uppercase tracking-widest transition-all shadow-lg shadow-cyan-500/40 transform active:scale-95">
+                                Iniciar Envio Criptografado
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer 2025 -->
+    <footer class="py-12 text-center border-t border-white/5">
+        <p class="text-[10px] text-gray-600 font-bold tracking-[0.3em]">© 2025 CON CRÉDITO SOLUÇÕES FINANCEIRAS | SEGURANÇA CERTIFICADA</p>
+    </footer>
+
+    <!-- Lógica de Validação e Segurança -->
+    <script>
+        const form = document.getElementById('formFinal');
+        const btn = document.getElementById('btnSubmit');
+
+        function validaCPF(c) {
+            c = c.replace(/[^\d]+/g,'');
+            if(c == '' || c.length != 11 || /^(.)\1+$/.test(c)) return false;
+            let a = 0;
+            for (let i=0; i<9; i++) a += parseInt(c.charAt(i)) * (10-i);
+            let r = 11 - (a % 11);
+            if (r == 10 || r == 11) r = 0;
+            if (r != parseInt(c.charAt(9))) return false;
+            a = 0;
+            for (let i=0; i<10; i++) a += parseInt(c.charAt(i)) * (11-i);
+            r = 11 - (a % 11);
+            if (r == 10 || r == 11) r = 0;
+            return (r == parseInt(c.charAt(10)));
+        }
+
+        form.addEventListener('submit', function(e) {
+            const nome = document.getElementById('nome').value.trim();
+            const cpf = document.getElementById('cpf').value;
+            const zap = document.getElementById('whatsapp').value;
+
+            // Validação de Nome Completo
+            if (nome.split(' ').length < 2) {
+                e.preventDefault(); alert('Por favor, informe seu nome completo.'); return;
+            }
+            // Validação Real de CPF
+            if (!validaCPF(cpf)) {
+                e.preventDefault(); alert('O CPF informado é inválido. Por favor, confira.'); return;
+            }
+            // Validação de Celular
+            if (zap.length !== 11) {
+                e.preventDefault(); alert('WhatsApp inválido. Digite 11 números (Ex: 31988887777).'); return;
+            }
+
+            btn.innerHTML = "<i class='fas fa-sync fa-spin'></i> VALIDANDO DADOS...";
+            btn.style.pointerEvents = "none";
+        });
+    </script>
+</body>
+</html>
